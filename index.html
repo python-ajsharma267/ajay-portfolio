@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ajay Sharma - Personal Portfolio. Digital Content Production Analyst and AEM Content Author. View my experience, skills, and projects.">
+    <meta name="author" content="Ajay Sharma">
+    <title>Ajay Sharma | Digital Content Production Analyst & AEM Content Author</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Canvas Background -->
+    <div id="canvas-container">
+        <canvas id="webgl"></canvas>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#hero" class="logo">
+                <div class="logo-mark">
+                    <span class="logo-char">A</span>
+                    <span class="logo-char">S</span>
+                    <div class="logo-ring"></div>
+                </div>
+                <span class="logo-text">AJAY<span class="text-glow">SHARMA</span></span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <span class="hero-tagline">Welcome to my Digital Space</span>
+                <h1 class="hero-title">Ajay Sharma</h1>
+                <h2 class="hero-subtitle">Digital Content Production Analyst <span class="divider">|</span> <span class="highlight">AEM Content Author</span></h2>
+                <p class="hero-desc">
+                    Subject Matter Expert (SME) specializing in Adobe Experience Manager (AEM Sites & DAM). I bridge the gap between creative design and robust content execution for global enterprise initiatives.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#experience" class="btn btn-primary">Explore Experience</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://linkedin.com/in/ajay-sharma-4931251a4" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:ajsharma2626@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+                    <a href="tel:9306972719" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <i class="fa-solid fa-chevron-down animate-bounce"></i>
+            </div>
+        </section>
+
+        <!-- About / Profile Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Professional Profile</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-card glass">
+                        <div class="card-glow"></div>
+                        <i class="fa-solid fa-user-tie card-icon"></i>
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am a Digital Content Management professional with <strong>2+ years of experience</strong> supporting high-impact digital marketing initiatives at Microsoft. I possess deep domain expertise in web publishing, digital asset management, and content governance.
+                        </p>
+                        <p>
+                            As an AEM Sites Subject Matter Expert (SME), I take pride in training and onboarding team members while ensuring that brand and accessibility guidelines are met at every step of the content lifecycle.
+                        </p>
+                    </div>
+                    
+                    <div class="about-card glass">
+                        <div class="card-glow"></div>
+                        <i class="fa-solid fa-cubes card-icon"></i>
+                        <h3>Core Philosophy</h3>
+                        <p>
+                            Digital content isn't just about placing images and text on a page—it's about creating intuitive user journeys, maintaining structural integrity, and optimizing visual assets to provide high-quality user experiences.
+                        </p>
+                        <p>
+                            I combine standard publishing methodologies with automated validation tools to optimize operational efficiency and deliver consistent results.
+                        </p>
+                    </div>
+
+                    <div class="quick-stats glass">
+                        <div class="stat-item">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Years of Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">SME</span>
+                            <span class="stat-label">AEM Sites Expert</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Brand Compliance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Work Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item glass">
+                        <div class="timeline-badge"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-date">Jan 2024 – Present</div>
+                        <h3 class="timeline-role">Analyst – Digital Content Production Analyst</h3>
+                        <h4 class="timeline-company"><i class="fa-solid fa-building"></i> WPP Production (Microsoft Account)</h4>
+                        <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Gurugram, India</span>
+                        
+                        <ul class="timeline-bullets">
+                            <li>Create, publish, and maintain <strong>Microsoft Customer Success Stories</strong> using Adobe Experience Manager (AEM Sites).</li>
+                            <li>Support Microsoft's product sales and marketing initiatives through customer-focused, high-impact digital content.</li>
+                            <li>Serve as <strong>Subject Matter Expert (SME)</strong> for AEM Sites, providing training, guidance, and onboarding for new team members.</li>
+                            <li>Manage digital assets, metadata, and content governance workflows through <strong>AEM DAM</strong>.</li>
+                            <li>Execute website updates, content migrations, and publishing activities while ensuring quality, speed, and brand compliance.</li>
+                            <li>Partner with stakeholders, designers, and content teams to deliver high-quality customer experiences.</li>
+                            <li>Perform QA, UAT, accessibility compliance, and content validation before publication.</li>
+                            <li>Develop Standard Operating Procedures (SOPs) and drive process improvements to increase publishing efficiency.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="project-container">
+                    <!-- Project 1: QA Optimization Tool -->
+                    <div class="project-card glass">
+                        <div class="project-info">
+                            <span class="project-date">Jan 2026 – May 2026</span>
+                            <h3 class="project-title">Marketing Content QA Optimization Tool</h3>
+                            <p class="project-desc">
+                                Developed an AI-powered content validation solution designed to automate the quality assurance process for Microsoft Customer Success Stories. The tool scans draft layouts and live assets, ensuring they adhere strictly to Microsoft's quality benchmarks, web accessibility guidelines (WCAG), and publishing standards.
+                            </p>
+                            <div class="project-tech">
+                                <span>AI Validation</span>
+                                <span>AEM Integration</span>
+                                <span>Quality Assurance</span>
+                                <span>Web Accessibility</span>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <!-- Floating abstract tech layout representing the QA tool -->
+                            <div class="tech-icon-cube">
+                                <div class="cube-face front">QA</div>
+                                <div class="cube-face back">AI</div>
+                                <div class="cube-face right">AEM</div>
+                                <div class="cube-face left">HTML</div>
+                                <div class="cube-face top"><i class="fa-solid fa-shield-halved"></i></div>
+                                <div class="cube-face bottom"><i class="fa-solid fa-code"></i></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Web Page Analyzer -->
+                    <div class="project-card glass">
+                        <div class="project-info">
+                            <span class="project-date">Jan 2026 – May 2026</span>
+                            <h3 class="project-title">Web Page Analyzer</h3>
+                            <p class="project-desc">
+                                Built a custom Python tool to parse web content, extract metadata, validate business logic, and automatically detect layout or publishing issues. Applied data validation and parsing techniques to compile structured audit outputs for content teams.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Metadata Extraction</span>
+                                <span>Data Parsing</span>
+                                <span>Validation Logic</span>
+                                <span>Structured Outputs</span>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="analyzer-visual-graphic">
+                                <div class="terminal-header">
+                                    <span class="terminal-dot"></span>
+                                    <span class="terminal-dot"></span>
+                                    <span class="terminal-dot"></span>
+                                </div>
+                                <div class="terminal-code">
+                                    <div class="code-line-anim"><span>import</span> bs4, urllib</div>
+                                    <div class="code-line-anim"><span>def</span> analyze(html):</div>
+                                    <div class="code-line-anim">  meta = extract(html)</div>
+                                    <div class="code-line-anim">  <span>return</span> validate(meta)</div>
+                                    <div class="code-line-anim">print(analyze(webpage))</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: AI Knowledge Assistant -->
+                    <div class="project-card glass">
+                        <div class="project-info">
+                            <span class="project-date">Ongoing Contribution</span>
+                            <h3 class="project-title">AI Knowledge Assistant</h3>
+                            <p class="project-desc">
+                                Structured and optimized digital assets inside Adobe Experience Manager (AEM) to enhance the accuracy, retrieval speed, and clarity of AI-generated responses. Improved formatting templates and metadata tags to help AI agents consume enterprise content seamlessly.
+                            </p>
+                            <div class="project-tech">
+                                <span>AEM CMS</span>
+                                <span>Content Structuring</span>
+                                <span>AI Response Optimization</span>
+                                <span>Knowledge Systems</span>
+                            </div>
+                        </div>
+                        <div class="project-visual">
+                            <div class="ai-visual-graphic">
+                                <div class="orbital-ring"></div>
+                                <div class="ai-node central"><i class="fa-solid fa-brain"></i></div>
+                                <div class="ai-node node-1"><i class="fa-solid fa-database"></i></div>
+                                <div class="ai-node node-2"><i class="fa-solid fa-code-compare"></i></div>
+                                <div class="ai-node node-3"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Education Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Skills & Education</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-edu-grid">
+                    <!-- Skills -->
+                    <div class="skills-block glass">
+                        <h3>Core Skills</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Adobe Experience Manager (AEM)</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Content Authoring & Management</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Enterprise CMS Platforms</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Project Management & Operations</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Quality Assurance (QA/UAT)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Analytics</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education & Certificates -->
+                    <div class="edu-certs-block">
+                        <!-- Education -->
+                        <div class="education-block glass">
+                            <h3>Education</h3>
+                            <div class="edu-item">
+                                <span class="edu-date">08/2022 – 07/2024</span>
+                                <h4>MCA (Masters of Computer Application)</h4>
+                                <span class="edu-school">GLA University</span>
+                                <span class="edu-location"><i class="fa-solid fa-location-dot"></i> Mathura, India</span>
+                            </div>
+                        </div>
+
+                        <!-- Certificates -->
+                        <div class="certificates-block glass">
+                            <h3>Certificates</h3>
+                            <div class="certs-grid">
+                                <a href="https://certification.adobe.com/pdf/course/id/1065301" target="_blank" rel="noopener noreferrer" class="cert-card">
+                                    <i class="fa-solid fa-certificate"></i>
+                                    <span>Adobe Experience Manager Foundations</span>
+                                </a>
+                                <a href="https://www.linkedin.com/learning/certificates/36b9d41a1be0b1f0f97129c7618f5f4356b0cb98e200946c8275d82b651ed117" target="_blank" rel="noopener noreferrer" class="cert-card">
+                                    <i class="fa-solid fa-robot"></i>
+                                    <span>Intro to Generative AI</span>
+                                </a>
+                                <a href="https://www.coursera.org/account/accomplishments/verify/VJA236YVQYFW" target="_blank" rel="noopener noreferrer" class="cert-card">
+                                    <i class="fa-solid fa-diagram-project"></i>
+                                    <span>Foundations of Project Management</span>
+                                </a>
+                                <a href="https://www.linkedin.com/learning/certificates/53c2497ce66f6fde54c4d2e4a0f603ecb876f0d01dbeb2b982d70bf571210f42" target="_blank" rel="noopener noreferrer" class="cert-card">
+                                    <i class="fa-solid fa-database"></i>
+                                    <span>SQL For Data Analysis</span>
+                                </a>
+                                <a href="https://certificates.platform.qa.com/9f3ffb4c1fe0ac40fd9c65930a4a2d6f42727a54.pdf" target="_blank" rel="noopener noreferrer" class="cert-card">
+                                    <i class="fa-solid fa-bullhorn"></i>
+                                    <span>Marketing Automation</span>
+                                </a>
+                                <a href="https://www.linkedin.com/learning/certificates/8adc275bcfe84dd38beab4d1f420c3b5f925cdbfbb2dcaad6ec9f1eb890d84a6" target="_blank" rel="noopener noreferrer" class="cert-card">
+                                    <i class="fa-solid fa-comments"></i>
+                                    <span>Stakeholder Communication Strategies</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Languages & Info Footer -->
+                <div class="meta-row glass">
+                    <div class="meta-col">
+                        <h4><i class="fa-solid fa-language"></i> Languages</h4>
+                        <div class="lang-items">
+                            <div class="lang-item">
+                                <span>English</span>
+                                <div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span></div>
+                            </div>
+                            <div class="lang-item">
+                                <span>Hindi</span>
+                                <div class="dots"><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span><span class="dot filled"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="meta-col contact-meta">
+                        <h4><i class="fa-solid fa-circle-info"></i> Personal Details</h4>
+                        <p><strong>Location:</strong> Gurugram, Haryana, India</p>
+                        <p><strong>DOB:</strong> 26th July 2000</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-cards">
+                        <a href="mailto:ajsharma2626@gmail.com" class="contact-card glass">
+                            <i class="fa-regular fa-envelope"></i>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>ajsharma2626@gmail.com</p>
+                            </div>
+                        </a>
+                        <a href="tel:9306972719" class="contact-card glass">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h4>Call Me</h4>
+                                <p>+91 9306972719</p>
+                            </div>
+                        </a>
+                        <a href="https://linkedin.com/in/ajay-sharma-4931251a4" target="_blank" rel="noopener noreferrer" class="contact-card glass">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <p>linkedin.com/in/ajay-sharma-4931251a4</p>
+                            </div>
+                        </a>
+                        <div class="contact-card glass">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Gurugram, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                    <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Let's talk about..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <div id="formStatus" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Ajay Sharma. All rights reserved.</p>
+            <p class="footer-design">Designed & Built with <i class="fa-solid fa-heart"></i> & 3D WebGL</p>
+        </div>
+    </footer>
+
+    <!-- Three.js (3D Library) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- GSAP (Animation Library) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
